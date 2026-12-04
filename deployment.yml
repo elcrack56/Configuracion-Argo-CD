@@ -12,7 +12,7 @@ spec:
   template:                   
     metadata:
       labels:
-        app: app-web           )
+        app: app-web
     spec:
       containers:
         - name: app-web
